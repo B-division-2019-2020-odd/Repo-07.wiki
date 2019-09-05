@@ -1,5 +1,18 @@
 # Engineering Exploration
 
-|Sr.No|   Name   |    DOB   |
-|-----|----------|----------|
-|01.  | Unknown  |01/02/2002| * 
+## Whiteboard Cleaner
+
+## #TeAm-07
+
+Team Members:-
+
+|Sr.No|   Name    |
+|-----|-----------|
+| 01. | Ananya S  |
+| 02. | Nachiket S|
+| 03. | Priyanka G|
+| 04. | Santosh M |
+
+
+## Need Statement:-
+In a classroom, several whiteboards are mounted on walls or on stands.Design a solution to clean the whiteboard surfaces automatically...
