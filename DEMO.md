@@ -66,4 +66,27 @@ In a classroom, several whiteboards are mounted on walls or on stands.Design a s
 | 01.   |  Is it easy to use?           |
 | 02.   |  Is it safe to use?           |
 | 03.   |  Is it time consuming         |
-| 04.   |  Is it affordable to everyone |                     
+| 04.   |  Is it affordable to everyone |
+
+
+## 1.2 Prioritize the identified design objectives
+
+|      Objectives     |  Mode of opearation | Easy to use | Flexibility | Other features |
+|---------------------|---------------------|-------------|-------------|----------------|
+|  Mode of operation  |         ***         |      1      |      1      |         1      |
+|  Easy to use        |          0          |     ***     |      0      |         1      |
+|  Flexibility        |          0          |      1      |     ***     |         1      |
+|  Other features     |          0          |      0      |      0      |        ***     |
+
+
+
+## Rank the objectives in order of decreasing value and the list is 
+| Sl.No |    Objectives     | Score |
+|-------|-------------------|-------|      
+|  01.  | Mode of operation |   03  |
+|  02.  | Flexibility       |   02  |
+|  03.  | Easy to use       |   01  |
+|  04.  | Other Features    |   00  |
+
+## Problem definition version 1.1 
+The objective of White Board Cleaner is the mode of operation,the flexibility of the White Board Cleaner, how easy to use and making oyher features...
