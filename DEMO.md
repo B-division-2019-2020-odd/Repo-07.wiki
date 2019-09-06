@@ -17,3 +17,12 @@ Team Members:-
 
 ## Need Statement:-
 In a classroom, several whiteboards are mounted on walls or on stands.Design a solution to clean the whiteboard surfaces automatically...
+
+
+
+1.Designers:-Chitrakshi
+2.Clients  :-Nachiket
+3.User     :-Santosh
+
+| Questions Such as | Answer | Objective | Function | Constraints |
+|
