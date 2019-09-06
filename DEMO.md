@@ -57,7 +57,10 @@ In a classroom, several whiteboards are mounted on walls or on stands.Design a s
 |3. A client can get to know the use of WBC within 1 time use      | WBC can be used by any age group of people     |
 
 
-1.1 Identify client's objectives                  
+
+
+## 1.1 Identify client's objectives :-  
+                
 | Sl.No |             Objectives        |
 |-------|-------------------------------|  
 | 01.   |  Is it easy to use?           |
