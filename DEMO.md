@@ -20,10 +20,8 @@ In a classroom, several whiteboards are mounted on walls or on stands.Design a s
 
 
 
-1.Designers:-Chitrakshi
+1.Designers:-Chitrakshi,Priyanka
 2.Clients  :-Nachiket
 3.User     :-Santosh
 
-|               Questions Such as                       |          Answer          |Objective|Function|Constraints|        |-------------------------------------------------------|--------------------------|---------|--------|-----------|
-|What is the max weight of whitebord cleaner?           | About 3000 Grams         |         |        |           |
-|How will be the cleaner used?                          | It is Automtic           |         |        |           |
+|               Questions Such as                       |          Answer          | Objective | Function | Constraints |        |-------------------------------------------------------|--------------------------|-----------|----------|-------------|
