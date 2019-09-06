@@ -27,10 +27,22 @@ In a classroom, several whiteboards are mounted on walls or on stands.Design a s
 |               Questions such as      |              Answer         |Objective|Function|Constraints|       
 |--------------------------------------|-----------------------------|---------|--------|-----------|
 |What is the max weight of the product?|   1000 Grams                |         |        |     Y     |
-|How will be the cleaner used ?        |   It is automatic           |         |    Y   |           |
+|Mode of operation                     |   It is automatic           |         |    Y   |           |
 |What will be the cost of it ?         |   4000Rs                    |         |        |     Y     |
 |What other features are excepted ?    |   It beeps after completion |         |    Y   |           |
 |What the shape of White Board Cleaner?|   Reactangular              |         |        |     Y     |
 |Is it easy to use?                    |   Yes                       |    Y    |        |           |
 |Is it safe to use?                    |   Yes                       |    Y    |        |           |
-|   
+|Is it flexible?                       |   Yes                       |    Y    |        |           |
+|Is it affordable to everyone?         |   Yes                       |    Y    |        |           |
+|Is it time consuming?                 |   Yes                       |    Y    |        |           | 
+|How efficiently it works ?            |   Better than dusters       |         |    Y   |          |
+|What is it's durability?              |   2 Years                   |         |        |           |
+|Does it work on solar?                |   No                        |         |        |           |
+|Used other than black ?               |   No                        |         |        |           |
+|What is the size of the board?        |   3*4 Feets                 |         |        |           |
+
+
+|               Observations and From  Lit.Survey                  |              Requirements                     |
+|1. Based on the weight of other cleaners                          |The total weight should not exceed 1kg         |
+|2. Based on the cost of completing products in the market         |cost of  the WBC should lie between Rs 3k to 4k|
