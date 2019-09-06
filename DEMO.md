@@ -99,3 +99,8 @@ The objective of White Board Cleaner is the mode of operation,the flexibility of
 4. How efficiently it can work? 
 5. Whether it can be used for any other colour expect black?
 6. What is the size of the board?
+
+
+## Problem definition version 1.2 
+The objectives of white board cleaner is the mode of operation ,flexibility of white board cleaner,movement of white board cleaner and easy usage of  white board cleaner   
+  
