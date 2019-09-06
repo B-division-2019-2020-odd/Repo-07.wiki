@@ -43,6 +43,24 @@ In a classroom, several whiteboards are mounted on walls or on stands.Design a s
 |What is the size of the board?        |   3*4 Feets                 |         |        |           |
 
 
-|               Observations and From  Lit.Survey                  |              Requirements                     |
-|1. Based on the weight of other cleaners                          |The total weight should not exceed 1kg         |
-|2. Based on the cost of completing products in the market         |cost of  the WBC should lie between Rs 3k to 4k|
+
+
+
+
+
+
+
+|               Observations and From  Lit.Survey                  |               Requirements                     |
+|------------------------------------------------------------------|------------------------------------------------|
+|1. Based on the weight of other cleaners                          | The total weight should not exceed 1kg         |
+|2. Based on the cost of other white Board Cleaners in the market  | Cost of whiteboard cleaner should not exceed 4k|
+|3. A client can get to know the use of WBC within 1 time use      | WBC can be used by any age group of people     |
+
+
+1.1 Identify client's objectives                  
+| Sl.No |             Objectives        |
+|-------|-------------------------------|  
+| 01.   |  Is it easy to use?           |
+| 02.   |  Is it safe to use?           |
+| 03.   |  Is it time consuming         |
+| 04.   |  Is it affordable to everyone |                     
