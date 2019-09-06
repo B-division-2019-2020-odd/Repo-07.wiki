@@ -20,9 +20,9 @@ In a classroom, several whiteboards are mounted on walls or on stands.Design a s
 
 
 
-1.Designers:-Chitrakshi,Priyanka
-2.Clients  :-Nachiket
-3.User     :-Santosh
+* 1.Designers:-Chitrakshi,Priyanka
+* 2.Clients  :-Nachiket
+* 3.User     :-Santosh
 
 |               Questions such as      |              Answer         |Objective|Function|Constraints|       
 |--------------------------------------|-----------------------------|---------|--------|-----------|
