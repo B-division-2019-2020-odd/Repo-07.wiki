@@ -90,3 +90,12 @@ In a classroom, several whiteboards are mounted on walls or on stands.Design a s
 
 ## Problem definition version 1.1 
 The objective of White Board Cleaner is the mode of operation,the flexibility of the White Board Cleaner, how easy to use and making oyher features...
+
+
+1.3 Identify Constraints 
+1. What is the maximum of white Board Cleaner ?
+2. How much cam it cost? 
+3. What is the shape of White Board Cleaner? 
+4. How efficiently it can work? 
+5. Whether it can be used for any other colour expect black?
+6. What is the size of the board?
