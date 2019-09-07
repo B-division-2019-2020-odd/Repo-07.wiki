@@ -54,7 +54,7 @@ use this to reduce the effort of the board user as well as to introduce the clas
 |What is it's durability?              |   2 Years                   |         |        |    Y      |
 |Does it work on solar?                |   No                        |         |    Y   |           |
 |Used other than black ?               |   No                        |         |        |           |
-|What is the size of the board?        |   3*4 Feets                 |         |        |    Y      |
+|What is the size of the board?        |   2*3 Feets                 |         |        |    Y      |
 
 
 
