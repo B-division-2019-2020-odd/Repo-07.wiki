@@ -1,5 +1,7 @@
 # Engineering Exploration
 
+### NEED STATEMENT
+
 ## Whiteboard Cleaner
 
 ## #TeAm-07
@@ -15,8 +17,20 @@ Team Members:-
 | 05. | Chitrakshi|
 
 
-## Need Statement:-
-In a classroom, several whiteboards are mounted on walls or on stands.Design a solution to clean the whiteboard surfaces automatically...
+## Problem Definition                                                                                                                                                                         
+At recent years whiteboard has become a crucial element at almost every educational institute. They are large
+in size, for that reason it is very time consuming and tedious process to erase the writings from the board
+with duster manually. It breaks concentration of both lecturers and listeners. Automatic Whiteboard Cleaner
+can solve these problems. Automatic whiteboard cleaner will reduce the time and also the effort. It takes around
+6secs to clear the board smoothly. This paper represents the design and construction of automatic whiteboard
+cleaner. The system consists of Arduino microcontroller, driver module, dc gear motor, rack and pinion
+mechanism, sonar sensor, supports, and a cleaner bar to give that an automation figure. When the switch is on,
+it moves across the full width of the board and its direction is reversed automatically in order to clean the
+board. So, this “Automatic Whiteboard Cleaner” is a great replacement of “duster” and it can be suggested to
+use this to reduce the effort of the board user as well as to introduce the classroom with an automation system.
+
+
+
 
 
 
@@ -102,5 +116,9 @@ The objective of White Board Cleaner is the mode of operation,the flexibility of
 
 
 ## Problem definition version 1.2 
-The objectives of white board cleaner is the mode of operation ,flexibility of white board cleaner,movement of white board cleaner and easy usage of  white board cleaner   
+The objective of White Board Cleaner is the mode of operation,the flexibility of the White Board Cleaner, how easy to use and making oyher features.The objectives of white board cleaner is the mode of operation ,flexibility of white board cleaner,movement of white board cleaner and easy usage of  white board cleaner 
+
+
+## ## Problem definition version 1.3
+ The objective of White Board Cleaner is the mode of operation,the flexibility of the White Board Cleaner, how easy to use and making oyher features.The objectives of white board cleaner is the mode of operation ,flexibility of white board cleaner,movement of white board cleaner and easy usage of  white board cleaner.
   
