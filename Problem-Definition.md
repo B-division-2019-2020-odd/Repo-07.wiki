@@ -18,12 +18,12 @@ Team Members:-
 
 * 1.Designers:-Chitrakshi,Priyanka
 * 2.Clients  :-Santosh,Ananya
-* 3.User     :-Nachiketh
-|               Questions such as      |              Answer              |Objective|Function|Constraints|       
+* 3.User     -Nachiketh                                                                                                                                
+|  Question such as                    |              Answer              |Objective|Function|Constraints|       
 |--------------------------------------|----------------------------------|---------|--------|-----------|
 |What is the max weight of the product?|   1000 Grams                     |         |        |     Y     |
-|Mode of operation                     |   It cleans the board completely |         |        |    Y      |           
-|What will be the cost of it ?mplete   |   4000Rs                         |         |        |     Y     |             |What the shape of White Board Cleaner?|   Reactangular                   |         |        |     Y     |
+|Mode of operation                     |   It cleans the board completely |         |        |     Y     |           
+|What will be the cost of it ?         |   4000Rs                         |         |        |     Y     |             |What the shape of White Board Cleaner?|   Rectangular                    |         |        |     Y     |
 |Is it easy to use?                    |   Yes                            |    Y    |        |           |
 |Is it safe to use?                    |   Yes                            |         |        |           |
 |How efficiently it works ?            |   Better than manual dusters     |         |    Y   |           |
@@ -90,7 +90,7 @@ Design an automated white board machine which is easy to use and flexible and re
 
 |Sl.NO|         FUNCTIONS                    |
 |-----|--------------------------------------|
-|01.  | Automatic                            |
+|01.  | It cleans the board completely       |
 |02.  | It indicates after completion of work|
 |03.  | Better than manual dusters           |
 
