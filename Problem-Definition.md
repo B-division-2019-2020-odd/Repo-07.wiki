@@ -17,8 +17,8 @@ Team Members:-
 | 05. | Chitrakshi|                                                                                                                                                               
 
 * 1.Designers:-Chitrakshi,Priyanka
-* 2.Clients  :-Nachiket,Santosh
-* 3.User     :-Ananya
+* 2.Clients  :-Santosh,Ananya
+* 3.User     :-Nachiketh
 
 |               Questions such as      |              Answer         |Objective|Function|Constraints|       
 |--------------------------------------|-----------------------------|---------|--------|-----------|
@@ -81,12 +81,12 @@ Team Members:-
 
 1.3 Identify Constraints
 
-| Sl,No |                  Constraints                   |
-|-------|------------------------------------------------| 
-|  01.  |Toy should not exceed 1000 gms.                 |
-|  02.  |Cost of the cleaner should not exceed Rs 4000\- |
-|  03.  |Shape of White Board Cleaner is Rectangular     |
-|  04.  |Size of the board 2*3 Feets                     |
+| Sl,No |                  Constraints                          |
+|-------|-------------------------------------------------------| 
+|  01.  |white board cleaner should not exceed weight 1000 gms  |
+|  02.  |Cost of the cleaner should not exceed Rs 4000/-        |
+|  03.  |Shape of White Board Cleaner is Rectangular            |
+|  04.  |Size of the board 2*3 Feets                            |
 
 
 
@@ -95,11 +95,11 @@ Design an automated white board machine which is easy to use and flexible and re
 
 1.4 Establish functions 
 
-|Sl.NO|         FUNCTIONS                |
-|-----|----------------------------------|
-|01.  | Automatic                        |
-|02.  | It beeps after completion of work|
-|03.  | Better than manual dusters       |
+|Sl.NO|         FUNCTIONS                    |
+|-----|--------------------------------------|
+|01.  | Automatic                            |
+|02.  | It indicates after completion of work|
+|03.  | Better than manual dusters           |
 
 ## ## Problem definition version 1.3
 Design an automated white board machine which is easy to use and flexible and rectangular in shape and the size of the board is 2*3 ft the cleaner weights below 1000 gms and the cost of the white board clean is below Rs.4000 and it is an automatic machine and it indicates the completion of work by beeping and it is better than other manual dusters.
