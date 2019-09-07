@@ -23,7 +23,7 @@ Team Members:-
 |   Question such as                    |              Answer              |Objective|Function|Constraints|       
 | --------------------------------------|----------------------------------|---------|--------|-----------|
 | What is the max weight of the product?|   1000 Grams                     |         |        |     Y     |
-| Mode of operation                     |   It cleans the board completely |         |        |     Y     |           
+| Mode of operation                     |   Automatic                      |    Y    |        |     Y     |           
 | What will be the cost of it ?         |   4000Rs                         |         |        |     Y     |            
 | What the shape of White Board Cleaner?|   Rectangular                    |         |        |     Y     |
 | Is it easy to use?                    |   Yes                            |    Y    |        |           |
@@ -35,12 +35,6 @@ Team Members:-
 
 
 
-
-
-
-
-
-
 |               Observations and From  Lit.Survey                  |               Requirements                     |
 |------------------------------------------------------------------|------------------------------------------------|
 |1. Based on the weight of other cleaners                          | The total weight should not exceed 1kg         |
@@ -48,14 +42,12 @@ Team Members:-
 |3. A client can get to know the use of WBC within 1 time use      | WBC can be used by any age group of people     |
 
 
-
-
 ## 1.1 Identify client's objectives :-  
                 
-| Sl.No |    Goals               |
-| 01.   |   Easy to use          |
-| 02.   |   Safe to use          |
-| 03.   |   Time consuming       |        
+| Sl.No |   Objectives      |
+| 01.   |   Easy to use     |
+| 02.   |   Safe to use     |
+| 03.   |   Time consuming  |        
 
 
 ## 1.2 Prioritize the identified design objectives
@@ -68,15 +60,13 @@ Team Members:-
 |  efficiency         |          1          |      1      |      1      |        ***     |    03   |
 
 
-
-
 ## Problem definition version 1.1 
  Design an automated machine of white board cleaner which can be easily used by the customer,which is flexible to use .
 
 
 1.3 Identify Constraints
 
-| Sl,No |                  Constraints                          |
+| Sl.No |                  Constraints                          |
 |-------|-------------------------------------------------------| 
 |  01.  |white board cleaner should not exceed weight 1000 gms  |
 |  02.  |Cost of the cleaner should not exceed Rs 4000/-        |
