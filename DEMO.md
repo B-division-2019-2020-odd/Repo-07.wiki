@@ -50,11 +50,11 @@ use this to reduce the effort of the board user as well as to introduce the clas
 |Is it flexible?                       |   Yes                       |    Y    |        |           |
 |Is it affordable to everyone?         |   Yes                       |    Y    |        |           |
 |Is it time consuming?                 |   Yes                       |    Y    |        |           | 
-|How efficiently it works ?            |   Better than dusters       |         |    Y   |          |
-|What is it's durability?              |   2 Years                   |         |        |           |
-|Does it work on solar?                |   No                        |         |        |           |
+|How efficiently it works ?            |   Better than dusters       |         |    Y   |           |
+|What is it's durability?              |   2 Years                   |         |        |    Y      |
+|Does it work on solar?                |   No                        |         |    Y   |           |
 |Used other than black ?               |   No                        |         |        |           |
-|What is the size of the board?        |   3*4 Feets                 |         |        |           |
+|What is the size of the board?        |   3*4 Feets                 |         |        |    Y      |
 
 
 
@@ -103,7 +103,7 @@ use this to reduce the effort of the board user as well as to introduce the clas
 |  04.  | Other Features    |   00  |
 
 ## Problem definition version 1.1 
-The objective of White Board Cleaner is the mode of operation,the flexibility of the White Board Cleaner, how easy to use and making oyher features...
+The objective of White Board Cleaner is the mode of operation,the flexibility of the White Board Cleaner, how easy to use and making other features...
 
 
 1.3 Identify Constraints 
