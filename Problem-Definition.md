@@ -45,6 +45,7 @@ Team Members:-
 ## 1.1 Identify client's objectives :-  
                 
 | Sl.No |   Objectives      |
+|-------|-------------------|
 | 01.   |   Easy to use     |
 | 02.   |   Safe to use     |
 | 03.   |   Time consuming  |        
