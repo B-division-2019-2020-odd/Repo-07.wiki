@@ -18,7 +18,7 @@ Team Members:-
 
 * 1.Designers:-Chitrakshi,Priyanka
 * 2.Clients  :-Santosh,Ananya
-* 3.User     -Nachiketh
+* 3.User     -Nachiket
                                                                                                                                 
 |   Question such as                    |              Answer              |Objective|Function|Constraints|       
 | --------------------------------------|----------------------------------|---------|--------|-----------|
