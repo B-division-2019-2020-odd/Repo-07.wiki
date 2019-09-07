@@ -18,18 +18,20 @@ Team Members:-
 
 * 1.Designers:-Chitrakshi,Priyanka
 * 2.Clients  :-Santosh,Ananya
-* 3.User     -Nachiketh                                                                                                                                
-|  Question such as                    |              Answer              |Objective|Function|Constraints|       
-|--------------------------------------|----------------------------------|---------|--------|-----------|
-|What is the max weight of the product?|   1000 Grams                     |         |        |     Y     |
-|Mode of operation                     |   It cleans the board completely |         |        |     Y     |           
-|What will be the cost of it ?         |   4000Rs                         |         |        |     Y     |             |What the shape of White Board Cleaner?|   Rectangular                    |         |        |     Y     |
-|Is it easy to use?                    |   Yes                            |    Y    |        |           |
-|Is it safe to use?                    |   Yes                            |         |        |           |
-|How efficiently it works ?            |   Better than manual dusters     |         |    Y   |           |
-|What is it's durability?              |   2 Years                        |         |        |    Y      |
-|Does it work on solar?                |   No                             |         |    Y   |           |
-|What is the size of the board?        |   2*3 Feets                      |         |        |    Y      |
+* 3.User     -Nachiketh
+                                                                                                                                
+|   Question such as                    |              Answer              |Objective|Function|Constraints|       
+| --------------------------------------|----------------------------------|---------|--------|-----------|
+| What is the max weight of the product?|   1000 Grams                     |         |        |     Y     |
+| Mode of operation                     |   It cleans the board completely |         |        |     Y     |           
+| What will be the cost of it ?         |   4000Rs                         |         |        |     Y     |            
+| What the shape of White Board Cleaner?|   Rectangular                    |         |        |     Y     |
+| Is it easy to use?                    |   Yes                            |    Y    |        |           |
+| Is it safe to use?                    |   Yes                            |         |        |           |
+| How efficiently it works ?            |   Better than manual dusters     |         |    Y   |           |
+| What is it's durability?              |   2 Years                        |         |        |    Y      |
+| Does it work on solar?                |   No                             |         |    Y   |           |
+| What is the size of the board?        |   2*3 Feets                      |         |        |    Y      |
 
 
 
