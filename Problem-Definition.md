@@ -4,7 +4,7 @@
 
 ## Whiteboard Cleaner
 
-## #TeAm-07
+## #Team-07
 
 Team Members:-
 
