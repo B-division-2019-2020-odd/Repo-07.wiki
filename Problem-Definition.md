@@ -58,9 +58,9 @@ Team Members:-
                 
 | Sl.No |      Objectives        |
 |-------|------------------------|  
-| 01.   |   easy to use          |
-| 02.   |   safe to use          |
-| 03.   |   time consuming       |        
+| 01.   |   Easy to use          |
+| 02.   |   Safe to use          |
+| 03.   |   Time consuming       |        
 
 
 ## 1.2 Prioritize the identified design objectives
@@ -74,31 +74,34 @@ Team Members:-
 
 
 
-## Rank the objectives in order of decreasing value and the list is 
-| Sl.No |    Objectives     | 
-|-------|-------------------|   
-|  01.  | efficiency        |   
-|  02.  | mode of operation |   
-|  03.  | Easy to use       |   
-|  04.  |  flexibility      |   
 
 ## Problem definition version 1.1 
- White Board Cleaner is the automatic, it is very flexible and easy to use
+ Design an automated machine of white board cleaner which can be easily used by the customer,which is flexible to use .
 
 
-1.3 Identify Constraints 
-1. 
-2. 
-3.  
-4. 
-5. 
-6. 
+1.3 Identify Constraints
+
+| Sl,No |                  Constraints                   |
+|-------|------------------------------------------------| 
+|  01.  |Toy should not exceed 1000 gms.                 |
+|  02.  |Cost of the cleaner should not exceed Rs 4000\- |
+|  03.  |Shape of White Board Cleaner is Rectangular     |
+|  04.  |Size of the board 2*3 Feets                     |
+
 
 
 ## Problem definition version 1.2 
-The objective of White Board Cleaner is the mode of operation,the flexibility of the White Board Cleaner, how easy to use and making oyher features.The objectives of white board cleaner is the mode of operation ,flexibility of white board cleaner,movement of white board cleaner and easy usage of  white board cleaner 
+Design an automated white board machine which is easy to use and flexible and rectangular in shape and the size of the board is 2*3 ft the cleaner weights below 1000 gms and the cost of the white board clean is below Rs.4000.
 
+1.4 Establish functions 
+
+|Sl.NO|         FUNCTIONS                |
+|-----|----------------------------------|
+|01.  | Automatic                        |
+|02.  | It beeps after completion of work|
+|03.  | Better than manual dusters       |
 
 ## ## Problem definition version 1.3
- The objective of White Board Cleaner is the mode of operation,the flexibility of the White Board Cleaner, how easy to use and making oyher features.The objectives of white board cleaner is the mode of operation ,flexibility of white board cleaner,movement of white board cleaner and easy usage of  white board cleaner.
+Design an automated white board machine which is easy to use and flexible and rectangular in shape and the size of the board is 2*3 ft the cleaner weights below 1000 gms and the cost of the white board clean is below Rs.4000 and it is an automatic machine and it indicates the completion of work by beeping and it is better than other manual dusters.
+ 
   
