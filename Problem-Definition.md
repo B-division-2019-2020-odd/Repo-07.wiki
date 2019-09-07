@@ -53,7 +53,7 @@ use this to reduce the effort of the board user as well as to introduce the clas
 |How efficiently it works ?            |   Better than dusters       |         |    Y   |           |
 |What is it's durability?              |   2 Years                   |         |        |    Y      |
 |Does it work on solar?                |   No                        |         |    Y   |           |
-|Used other than black ?               |   No                        |         |        |           |
+|Used other than black ?               |   No                        |         |        |    Y      |
 |What is the size of the board?        |   2*3 Feets                 |         |        |    Y      |
 
 
