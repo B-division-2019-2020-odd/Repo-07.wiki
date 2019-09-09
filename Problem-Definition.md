@@ -23,7 +23,7 @@ Team Members:-
 |   Question such as                    |              Answer              |Objective|Function|Constraints|       
 | --------------------------------------|----------------------------------|---------|--------|-----------|
 | What is the max weight of the product?|   1000 Grams                     |         |        |     Y     |
-| Mode of operation                     |   Automatic                      |    Y    |        |     Y     |           
+| Mode of operation                     |   Automatic                      |    Y    |        |           |           
 | What will be the cost of it ?         |   4000Rs                         |         |        |     Y     |            
 | What the shape of White Board Cleaner?|   Rectangular                    |         |        |     Y     |
 | Is it easy to use?                    |   Yes                            |    Y    |        |           |
