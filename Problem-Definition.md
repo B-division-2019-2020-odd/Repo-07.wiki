@@ -91,8 +91,7 @@ Design an automated white board machine which is easy and safe to use and most i
 |-----|--------------------------------------|
 |01.  | It cleans the board completely       |
 |02.  | It indicates after completion of work|
-|03.  | It sprays the liquid that help
-        in cleaning                          |
+|03.  | It sprays the liquid                 |
 |04.  | It provides space to keep markers    |
 
 ## ## Problem definition version 1.3
