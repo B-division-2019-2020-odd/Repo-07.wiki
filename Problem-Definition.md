@@ -31,7 +31,7 @@ Team Members:-
 | How efficiently it works ?            |   Better than manual dusters     |         |    Y   |           |
 | What is it's durability?              |   2 Years                        |         |        |    Y      |
 | Does it work on solar?                |   No                             |         |    Y   |           |
-| What is the size of the board?        |   2*3 Feets                      |         |        |    Y      |
+| What is the size of the board?        |   2*3 Feet                       |         |        |    Y      |
 
 
 
