@@ -27,7 +27,7 @@ Team Members:-
 | What will be the cost of it ?         |   4000Rs                         |         |        |     Y     |            
 | What the shape of White Board Cleaner?|   Rectangular                    |         |        |     Y     |
 | Is it easy to use?                    |   Yes                            |    Y    |        |           |
-| Is it safe to use?                    |   Yes                            |         |        |           |
+| Is it safe to use?                    |   Yes                            |   Y     |        |           |
 | How efficiently it works ?            |   Better than manual dusters     |         |    Y   |           |
 | What is it's durability?              |   2 Years                        |         |        |    Y      |
 | Does it work on solar?                |   No                             |         |    Y   |           |
