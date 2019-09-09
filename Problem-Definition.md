@@ -48,7 +48,8 @@ Team Members:-
 |-------|-------------------|
 | 01.   |   Easy to use     |
 | 02.   |   Safe to use     |
-| 03.   |   Time saving     |        
+| 03.   |   Time saving     |
+| 04.   |   Flexibility     |   
 
 
 ## 1.2 Prioritize the identified design objectives
