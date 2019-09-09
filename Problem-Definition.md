@@ -57,7 +57,7 @@ Team Members:-
 |---------------------|---------------------|-------------|-------------|----------------|---------|
 |  Mode of operation  |         ***         |      1      |      1      |         0      |    02   |
 |  Easy to use        |          0          |     ***     |      0      |         1      |    01   |
-|  Flexibility        |          0          |      0      |     ***     |         1      |    01   |
+|  Flexibility        |          0          |      0      |     ***     |         0      |    00   |
 |  efficiency         |          1          |      1      |      1      |        ***     |    03   |
 
 
@@ -72,7 +72,7 @@ Team Members:-
 |  01.  |white board cleaner should not exceed weight 1000 gms  |
 |  02.  |Cost of the cleaner should not exceed Rs 4000/-        |
 |  03.  |Shape of White Board Cleaner is Rectangular            |
-|  04.  |Size of the board 2*3 Feets                            |
+|  04.  |Size of the board 2*3 Feet                             |
 
 
 
