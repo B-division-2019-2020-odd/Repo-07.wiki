@@ -87,6 +87,7 @@ Design an automated white board machine which is easy to use and flexible and re
 |01.  | It cleans the board completely       |
 |02.  | It indicates after completion of work|
 |03.  | Better than manual dusters           |
+|04.  | Portable                             |
 
 ## ## Problem definition version 1.3
 Design an automated white board machine which is easy to use and flexible and rectangular in shape and the size of the board is 2*3 ft the cleaner weights below 1000 gms and the cost of the white board clean is below Rs.4000 and it is an automatic machine and it indicates the completion of work by beeping and it is better than other manual dusters.
