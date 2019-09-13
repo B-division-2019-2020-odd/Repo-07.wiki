@@ -83,7 +83,7 @@ Team Members:-
 
 
 ## Problem definition version 1.2 
-Design an automated white board machine which is easy and safe to use and most importantly is stable and portable. The task will be completed in approx. 4 months and cost shouldn't exceed Rs.4000/- and the material used for the machine will be magnetic. The size of the board is 2*3 feet.
+Design an automated white board machine which is easy and safe to use and is stable and portable. The task will be completed in approx. 4 months and cost shouldn't exceed Rs.4000/- and the material used for the machine will be magnetic. The size of the board is 2*3 feet.
 
 1.4 Establish functions 
 
@@ -95,6 +95,6 @@ Design an automated white board machine which is easy and safe to use and most i
 |04.  | It provides space to keep markers    |
 
 ## ## Problem definition version 1.3
-Design an automated white board machine which is easy and safe to use and most importantly is stable and is portable.The size of the board is 2*3 ft,the time to complete the task is approx. 4 months and the cost of the white board cleaner shouldn't exceed Rs. 4000/-. It sprays the liquid, cleans the white board completely and so does indicate the completion of the work. It provides space to keep markers.
+Design an automated white board machine which is easy and safe to use and is stable and is portable.The size of the board is 2*3 ft,the time to complete the task is approx. 4 months and the cost of the white board cleaner shouldn't exceed Rs. 4000/-. It sprays the liquid, cleans the white board completely and so does indicate the completion of the work. It provides space to keep markers.
  
   
