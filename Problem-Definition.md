@@ -28,15 +28,14 @@ Team Members:-
 | Is it portable?                       |   Yes, it is.                    |    Y    |        |           |
 | Is it easy to use?                    |   Yes                            |    Y    |        |           |
 | Is it safe to use?                    |   Yes                            |    Y    |        |           |
-| Is it stable?                         |   Yes                            |    Y    |        |           |
 | Material of the machine               |   Magnetic                       |         |        |    Y      |
 | Does it indicate the completion 
  of the task?                           |   Yes                            |         |    Y   |           |
 | What is the size of the board?        |   2*3 Feet                       |         |        |    Y      |
-| Time taken to complete the task       |   approx. 4 months               |         |        |    Y      |
+| Does it clean white board only?       |   Yes                            |         |        |    Y      |
 | Spraying of the liquid                |   Available                      |         |    Y   |           |
 | Storage to keep the markers           |   Provided                       |         |    Y   |           |
-
+| Does it work on wireless control?     |   Yes                            |         |    Y   |           |
 
 |               Observations and From  Lit.Survey                  |               Requirements                     |
 |------------------------------------------------------------------|------------------------------------------------|
@@ -52,38 +51,36 @@ Team Members:-
 | 01.   |   Easy to use     |
 | 02.   |   Safe to use     |
 | 03.   |   Portability     |
-| 04.   |   Stability       |
-| 05.   |   Automatic       |    
+| 04.   |   Automatic       |    
 
 
 ## 1.2 Prioritize the identified design objectives
 
-|      Goals          |  Automatic          | Easy to use | Stability   |  Portability   |  Safety | Score |              
-|---------------------|---------------------|-------------|-------------|----------------|---------|-------|
-|  Automatic          |         ***         |      1      |      0      |        1       |    1    |   3   |
-|  Easy to use        |          0          |     ***     |      0      |        1       |    0    |   1   |
-|  Stability          |          1          |      1      |     ***     |        1       |    1    |   4   |
-|  Portability        |          0          |      0      |      0      |       ***      |    0    |   0   |
-|  Safety             |          0          |      1      |      0      |        1       |   ***   |   2   |
+|      Goals          |  Automatic          | Easy to use |   Portability   |  Safety | Score |              
+|---------------------|---------------------|-------------|-----------------|---------|-------|
+|  Automatic          |         ***         |      1      |      1          |     1   |   3   |
+|  Easy to use        |          0          |     ***     |      0          |     0   |   0   |
+|  Portability        |          0          |      1      |     ***         |     1   |   2   |
+|  Safety             |          0          |      1      |      0          |  ***    |   1   |   
 
 
 ## Problem definition version 1.1 
- Design an automated machine of white board cleaner which is easy,safe,portable and stable to use by the customer.
+ Design an automatic white board cleaner which is easy to use,has safety measures and is portable.
 
 
 1.3 Identify Constraints
 
 | Sl.No |                  Constraints                          |
 |-------|-------------------------------------------------------| 
-|  01.  |Task will be completed in approx. 4 months             |
+|  01.  |It cleans whiteboard only.                             |
 |  02.  |Cost of the cleaner shouldn't exceed Rs. 4000/-        |
-|  03.  |Material used will be magnetic                         |
+|  03.  |Material used for the cleaner will be magnetic         |
 |  04.  |Size of the board is 2*3 Feet                          |
 
 
 
 ## Problem definition version 1.2 
-Design an automated white board machine which is easy and safe to use and is stable and portable. The task will be completed in approx. 4 months and cost shouldn't exceed Rs.4000/- and the material used for the machine will be magnetic. The size of the board is 2*3 feet.
+Design an automatic white board cleaner which is easy to use and has safety measures.It is portable.It cleans the white board only.And the cost shouldn't exceed Rs.4000/- and the material used for the cleaner will be magnetic. The size of the board is 2*3 feet.
 
 1.4 Establish functions 
 
@@ -93,8 +90,8 @@ Design an automated white board machine which is easy and safe to use and is sta
 |02.  | It indicates after completion of work|
 |03.  | It sprays the liquid                 |
 |04.  | It provides space to keep markers    |
-
+|05.  | It works on wireless control         |
 ## ## Problem definition version 1.3
-Design an automated white board machine which is easy and safe to use and is stable and is portable.The size of the board is 2*3 ft,the time to complete the task is approx. 4 months and the cost of the white board cleaner shouldn't exceed Rs. 4000/-. It sprays the liquid, cleans the white board completely and so does indicate the completion of the work. It provides space to keep markers.
+Design an automatic white board machine which is easy to use and has safety measures.It is portable.The size of the board is 2*3 ft,the cleaner cleans white board only and the cost of the white board cleaner shouldn't exceed Rs. 4000/-. It sprays the liquid, cleans the white board completely and so does indicate the completion of the work. It provides space to keep markers.It works on wireless control.
  
   
