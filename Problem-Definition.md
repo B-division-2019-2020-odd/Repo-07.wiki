@@ -29,8 +29,8 @@ Team Members:-
 | Is it easy to use?                    |   Yes                            |    Y    |        |           |
 | Is it safe to use?                    |   Yes                            |    Y    |        |           |
 | Material of the machine               |   Magnetic                       |         |        |    Y      |
-| Does it indicate the completion 
- of the task?                           |   Yes                            |         |    Y   |           |
+| Does it indicate the completion of
+  the task?                             |   Yes                            |         |    Y   |           |
 | What is the size of the board?        |   2*3 Feet                       |         |        |    Y      |
 | Does it clean white board only?       |   Yes                            |         |        |    Y      |
 | Spraying of the liquid                |   Available                      |         |    Y   |           |
