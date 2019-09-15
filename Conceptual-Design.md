@@ -15,7 +15,7 @@ Design an automatic white board machine which is easy to use and has safety meas
 
 ## Black Box Model:
 
-![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(6).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(6).png?raw=true)
+![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(8).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(8).png?raw=true)
 
 
 ## Function of the system:
