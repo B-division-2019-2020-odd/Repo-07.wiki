@@ -15,7 +15,7 @@ Design an automatic white board machine which is easy to use and has safety meas
 
 ## Black Box Model:
 
-
+![	](	)
 
 
 ## Function of the system:
