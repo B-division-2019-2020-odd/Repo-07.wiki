@@ -6,8 +6,25 @@
 Design an automatic white board machine which is easy to use and has safety measures.It is portable.The size of the board is 2*3 ft,the cleaner cleans white board only and the cost of the white board cleaner shouldn't exceed Rs. 4000/-. It sprays the liquid, cleans the white board completely and so does indicate the completion of the work. It provides space to keep markers.It works on wireless control.
 
 ## Task 2.2:
+
 |   Inputs    |   Outputs   |
 | ------------|-------------|
 |1.Electrical energy|1.Spraying of the liquid|
 |2.Program code|2.Cleaning of the board|
 |3.Switching the button|3.Indication of completed task|
+
+## Black Box Model:
+
+
+
+
+## Function of the system:
+
+|SL.NO|  Functions  |
+|-----|-------------|
+|01.|Spraying of liquid|
+|02.|Cleaning of the board|
+|03.|Indication of completed task|
+|04.|Space for keeping the markers|
+
+
