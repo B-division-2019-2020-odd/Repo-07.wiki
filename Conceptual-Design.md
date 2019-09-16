@@ -28,8 +28,8 @@ Design an automatic white board machine which is easy to use and has safety meas
 |04.|Space for keeping the markers|
 |05.|Works on wireless|
 
-
-
+### Function Tree
+![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(5).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(5).png?raw=true)
 
 
 ## Task 2.3.3: Morphological Chart
