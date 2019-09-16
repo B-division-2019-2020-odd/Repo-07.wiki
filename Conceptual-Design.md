@@ -28,3 +28,14 @@ Design an automatic white board machine which is easy to use and has safety meas
 |04.|Space for keeping the markers|
 |05.|Works on wireless|
 
+
+
+
+
+## Task 2.3.3: Morphological Chart
+
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|------|------|------|------|
+|Wireless Connection|Bluetooth|Wi-Fi|Remote|
+
+
