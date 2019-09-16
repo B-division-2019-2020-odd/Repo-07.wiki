@@ -31,6 +31,9 @@ Design an automatic white board machine which is easy to use and has safety meas
 ### Function Tree
 ![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(5).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(5).png?raw=true)
 
+## Glass Box
+![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(13).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(13).png?raw=true)
+
 
 ## Task 2.3.3: Morphological Chart
 
