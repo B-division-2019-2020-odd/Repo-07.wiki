@@ -44,4 +44,6 @@ Design an automatic white board machine which is easy to use and has safety meas
 |Indicators|Digital Display|Buzzer| LED Lights|
 |Space Providing|Container|
 
+## Concept 1
+
 
