@@ -40,7 +40,7 @@ Design an automatic white board machine which is easy to use and has safety meas
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
 |Wireless Connection|Bluetooth|Wi-Fi|Remote|
-|Cleaners|Manual Dusters|Cloth|Sponge|Wipers|
+|Cleaners|Brushes|Cloth|Sponge|Wipers|
 |Indicators|Digital Display|Buzzer| LED Lights|
 |Space Providing|Container|
 
