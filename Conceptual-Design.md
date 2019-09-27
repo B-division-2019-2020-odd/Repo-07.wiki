@@ -56,7 +56,7 @@ Design an automatic white board machine which is easy to use and has safety meas
 ![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-27%20at%206.38.01%20PM.jpeg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-27%20at%206.38.01%20PM.jpeg?raw=true)
 
 ## Concept Design 5
-
+![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-27%20at%206.38.00%20PM.jpeg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-27%20at%206.38.00%20PM.jpeg?raw=true)
 
 
 
