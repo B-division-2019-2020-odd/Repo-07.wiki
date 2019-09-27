@@ -45,19 +45,17 @@ Design an automatic white board machine which is easy to use and has safety meas
 |Space Providing|Container|
 
 ## Concept Design 1
-![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/830c3fd9-0f08-4958-bea2-ad5f525c4582.jpg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/830c3fd9-0f08-4958-bea2-ad5f525c4582.jpg?raw=true)
 
 ## Concept Design 2
-![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/3902e6c7-cfee-4fd6-836e-de5096075052.jpg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/3902e6c7-cfee-4fd6-836e-de5096075052.jpg?raw=true)
+
 
 ## Concept Design 3
-![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/f5e2bcca-db5d-43cf-9054-25ab225de858.jpg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/f5e2bcca-db5d-43cf-9054-25ab225de858.jpg?raw=true)
+
 
 ## Concept Design 4
-![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/b7a1f87b-5f22-4a37-908b-43332289231a.jpg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/b7a1f87b-5f22-4a37-908b-43332289231a.jpg?raw=true)
+
 
 ## Concept Design 5
-![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/b92bff98-d868-4aaa-9db9-03197118c8e3.jpg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/b92bff98-d868-4aaa-9db9-03197118c8e3.jpg?raw=true)
 
 
 
