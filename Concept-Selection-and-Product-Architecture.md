@@ -19,7 +19,7 @@
 |-Score     |             |             |              |             |             |
 |Total      |             |             |              |             |             |
 
-The Best Concept selected is
+## The Best Concept selected is
 
 
 ## Template for Conceptual Selection
