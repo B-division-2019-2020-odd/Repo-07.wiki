@@ -37,7 +37,7 @@
 |   03          |Safe to use   |           |                                                     |
 |               |Easy to use   |           |                                                     |
 |               |Portability   |           |                                                     |
-|               |Automatic     |           |It is fully automatic device with remote controls.   |
+|               |Automatic     |           |                                                     |
 |   04          |Safe to use   |           |It doesn't contain any harmful substances. So it is  |                                                   |               |              |           |safe to use.                                         |
 |               |Easy to use   |           |As it is fully automatic, just a tap starts the      | 
 |               |              |           |machine.So it is easy to use.                        |                             
