@@ -43,7 +43,7 @@ Design an automatic white board machine which is easy to use and has safety meas
 |Cleaners|Brushes|Cloth|Sponge|Wipers|
 |Indicators|Digital Display|Buzzer| LED Lights|
 |Space Providing|Container|
-
+|Spraying of liquid|Isopropyl|Acetone|Hand Sanitizer|Water mixed with dish soap|
 ## Concept Design 1
 ![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-27%20at%206.37.59%20PM.jpeg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-27%20at%206.37.59%20PM.jpeg?raw=true)
 ## Concept Design 2
