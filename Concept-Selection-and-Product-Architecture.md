@@ -54,6 +54,7 @@
 
 
 ## clustering of sub-functions and functions into sub-systems in function tree
+![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(5).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(5).png?raw=true)
 ## Identified list of sub-systems  
 | Sl. No.      |    Subsytem   |
 |--------------|---------------|
@@ -69,12 +70,11 @@
    Data interaction     : Signals the indication of completion of task.
 
 ## Chart 
-![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(5).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(5).png?raw=true)       
-## Cleaning task      
-| Interactions        |   Indicators    | Working      |
-|----                 |-----------------|--------------|
-|Material interactions|     YES         |     NO       |  
-|Energy interactions  |     YES         |     NO       |  
-|Spatial interactions |     YES         |     NO       |   
-|Data interactions    |     NO          |     YES      |   
-By                                    
+             
+| Interactions        |Cleaning task    |   Indicators    | Working      |
+|----                 |-----------------|-----------------|--------------|
+|Material interactions|     YES         |     NO          |  NO          |
+|Energy interactions  |     YES         |     NO          |  NO          | 
+|Spatial interactions |     YES         |     NO          |  NO          |
+|Data interactions    |     NO          |     YES         |  YES         |
+                                  
