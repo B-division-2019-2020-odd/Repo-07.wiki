@@ -35,15 +35,19 @@
                                             because of the use of worm and worm wheel gear and
                                             even rack and pinion.                                |
 |               |Automatic     |           |It is battery operated                               |
-|   03          |Safe to use   |           |             |
-|               |Easy to use   |           |             |
-|               |Portability   |           |             |
-|               |Automatic     |           |             |
-|   04          |Safe to use   |           |             |
-|               |Easy to use   |           |             |
-|               |Portability   |           |             |
-|               |Automatic     |           |             |         
-|   05          |Safe to use   |           |             |
-|               |Easy to use   |           |             |
-|               |Portability   |           |             |
-|               |Automatic     |           |             |
+|   03          |Safe to use   |           |                                                     |
+|               |Easy to use   |           |                                                     |
+|               |Portability   |           |                                                     |
+|               |Automatic     |           |                                                     |
+|   04          |Safe to use   |           |                                                   |
+|               |Easy to use   |           |                                                     |
+|               |Portability   |           |                                                     |
+|               |Automatic     |           |                                                     |         
+|   05          |Safe to use   |           |As the gears are used it may harm the user. So it is
+                                            not safe to use                                      |
+|               |Easy to use   |           |It has many mechanisms involved and so it is not that
+                                            easy to use.                                         |
+|               |Portability   |           |It isn't a heavy machine and it can be carried.      |
+|               |Automatic     |           |It has got spur gears and other mechanisms which make 
+                                            it a  fully automatic machine                        |
+                                                                         
