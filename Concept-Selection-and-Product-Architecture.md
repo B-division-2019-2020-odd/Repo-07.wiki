@@ -77,4 +77,22 @@
 |Energy interactions  |     NO          |     NO          |  
 |Spatial interactions |     YES         |     NO          |  
 |Data interactions    |     YES         |     YES         |  
+ 
+## Indicators
+
+|Interactions         |  Cleaning task  |   Working  |     
+|-----                |  -----          | ---------- |
+|Material interactions|    NO           |   NO       |
+|Energy interactions  |    YES          |   NO       |
+|Spatial interactions |    NO           |   NO       |
+|Data interactions    |    NO           |   YES      |
+
+## Working on wireless
+
+|Interactions         |  Cleaning task  | Indicators |
+|-------              |-----------------|------------|
+|Material interactions|     YES         |   NO       |
+|Energy interactions  |     YES         |   NO       |
+|Spatial interactions |      NO         |   NO       |
+|Data interactions    |     NO          |   YES      |
                                   
