@@ -62,6 +62,8 @@
 |     1        |Cleaning task  |
 |     2        |Indicators     |
 |     3        |Working        |
+## Component Hierarchy
+![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(17).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(17).png?raw=true)
 
 ## System interaction details table 
 ## Interaction details
