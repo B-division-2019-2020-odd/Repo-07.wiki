@@ -72,10 +72,10 @@
 
 ## Chart 
              
-| Interactions        |Cleaning task    |   Indicators    | Working      |
-|----                 |-----------------|-----------------|--------------|
-|Material interactions|     YES         |     NO          |  NO          |
-|Energy interactions  |     YES         |     NO          |  NO          | 
-|Spatial interactions |     YES         |     NO          |  NO          |
-|Data interactions    |     NO          |     YES         |  YES         |
+| Interactions        |Cleaning task    |   Indicators    | 
+|----                 |-----------------|-----------------|
+|Material interactions|     YES         |     NO          |  
+|Energy interactions  |     YES         |     NO          |  
+|Spatial interactions |     YES         |     NO          |  
+|Data interactions    |     NO          |     YES         |  
                                   
