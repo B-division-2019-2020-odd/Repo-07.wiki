@@ -20,7 +20,7 @@
 |Total      |   35        |    -3       | Datum        |     12      |     9       |
 
 ## The Best Concept selected is DESIGN 01
-https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-27%20at%206.38.01%20PM.jpeg?raw=true
+![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-27%20at%206.38.01%20PM.jpeg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-27%20at%206.38.01%20PM.jpeg?raw=true)
 
 
 ## Template for Conceptual Selection
