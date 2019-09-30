@@ -31,15 +31,13 @@
 |               |Automatic     |           |             |
 |   02          |Safe to use   |           |It is safe to use as their is no manual involvement. |
 |               |Easy to use   |           |As it is automatic its operation is easy.            |
-|               |Portability   |           |It is not portable as the machine is bit heavier
-                                            because of the use of worm and worm wheel gear and
-                                            even rack and pinion.                                |
+|               |Portability   |           |It is not portable as the machine is bit heavier.    |
 |               |Automatic     |           |It is battery operated                               |
 |   03          |Safe to use   |           |                                                     |
 |               |Easy to use   |           |                                                     |
 |               |Portability   |           |                                                     |
 |               |Automatic     |           |                                                     |
-|   04          |Safe to use   |           |                                                   |
+|   04          |Safe to use   |           |                                                     |
 |               |Easy to use   |           |                                                     |
 |               |Portability   |           |                                                     |
 |               |Automatic     |           |                                                     |         
