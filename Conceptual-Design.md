@@ -29,7 +29,7 @@ Design an automatic white board machine which is easy to use and has safety meas
 |05.|Works on wireless|
 
 ### Function Tree
-![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(5).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(5).png?raw=true)
+![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-30%20at%207.43.21%20PM%20(2).jpeg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-30%20at%207.43.21%20PM%20(2).jpeg?raw=true)
 
 ## Glass Box
 ![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(13).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(13).png?raw=true)
