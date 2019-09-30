@@ -41,10 +41,8 @@
 |               |Portability   |   -7      |It isn't that heavy. It is portable.                 |                    
 |               |Automatic     |   +9      |It isn't fully automatic. As the spraying work is    |
 |               |              |           |manual                                               |         
-|   05          |Safe to use   |   -6      |As the gears are used it may harm the user. So it is |
-|               |              |           | not safe to use                                     |
-|               |Easy to use   |   -8      |It has many mechanisms involved and so it is not that
-|               |              |           |  easy to use.                                       |
+|   05          |Safe to use   |   -6      |As the gears are used it may harm the user. So it is not safe to use|
+|               |Easy to use   |   -8      |It has many mechanisms involved and so it is not that easy to use|
 |               |Portability   |   +14     |It isn't a heavy machine and it can be carried.      |
 |               |Automatic     |   +9      |It has got spur gears and other mechanisms which make
 |               |              |           |it a  fully automatic machine                        |
