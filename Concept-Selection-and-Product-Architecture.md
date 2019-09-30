@@ -73,11 +73,12 @@
    Data interaction     : Signals the indication of completion of task.
 
 ## Chart 
+## Cleaning task
              
-| Interactions        |Cleaning task    |   Indicators    | 
+| Interactions        |   Indicators    |   Working       | 
 |----                 |-----------------|-----------------|
-|Material interactions|     YES         |     NO          |  
-|Energy interactions  |     YES         |     NO          |  
+|Material interactions|     NO          |     NO          |  
+|Energy interactions  |     NO          |     NO          |  
 |Spatial interactions |     YES         |     NO          |  
-|Data interactions    |     NO          |     YES         |  
+|Data interactions    |     YES         |     YES         |  
                                   
