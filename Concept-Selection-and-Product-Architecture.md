@@ -49,6 +49,6 @@
 |               |Easy to use   |   -8      |It has many mechanisms involved and so it is not that
 |               |              |           |  easy to use.                                       |
 |               |Portability   |   +14     |It isn't a heavy machine and it can be carried.      |
-|               |Automatic     |   +9      |It has got spur gears and other mechanisms which make| 
+|               |Automatic     |   +9      |It has got spur gears and other mechanisms which make
 |               |              |           |it a  fully automatic machine                        |
                                                                          
