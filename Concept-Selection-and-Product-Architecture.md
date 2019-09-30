@@ -68,7 +68,8 @@
    Spatial interaction  : Geometrical dimensions, tolerance, degrees of freedom and constraints.           
    Data interaction     : Signals the indication of completion of task.
 
-## Chart        
+## Chart 
+![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(5).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(5).png?raw=true)       
 ## Cleaning task      
 | Interactions        |   Indicators    | Working      |
 |----                 |-----------------|--------------|
