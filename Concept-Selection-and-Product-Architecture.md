@@ -25,30 +25,30 @@
 ## Template for Conceptual Selection
 |Design Idea No.|Objective     |Score given|Justification|
 |---------------|---------     |-----------|-------------|
-|   01          |Safe to use   |           |There is no manual work, there is no harmful         |
+|   01          |Safe to use   |   +6      |There is no manual work, there is no harmful         |
 |               |              |           |substance used also. So it is safe to use.           |
-|               |Easy to use   |           |Since it is fully automatic, it is easy to use.      |
-|               |Portability   |           |It is portable as lighter materials are used.        |
-|               |Automatic     |           |It is fully automatic as it is remote controlled.    |
-|   02          |Safe to use   |           |It is safe to use as their is no manual involvement. |
-|               |Easy to use   |           |As it is automatic its operation is easy.            |
-|               |Portability   |           |It is not portable as the machine is bit heavier.    |
-|               |Automatic     |           |It is battery operated                               |
+|               |Easy to use   |   +4      |Since it is fully automatic, it is easy to use.      |
+|               |Portability   |   +7      |It is portable as lighter materials are used.        |
+|               |Automatic     |   +18     |It is fully automatic as it is remote controlled.    |
+|   02          |Safe to use   |   +6      |It is safe to use as their is no manual involvement. |
+|               |Easy to use   |   -4      |As it is automatic its operation is easy.            |
+|               |Portability   |   -14     |It is not portable as the machine is bit heavier.    |
+|               |Automatic     |   +9      |It is battery operated                               |
 |   03          |Safe to use   |           |                                                     |
 |               |Easy to use   |           |                                                     |
 |               |Portability   |           |                                                     |
 |               |Automatic     |           |                                                     |
-|   04          |Safe to use   |           |It doesn't contain any harmful substances. So it is  |                                                   |               |              |           |safe to use.                                         |
-|               |Easy to use   |           |As it is fully automatic, just a tap starts the      | 
+|   04          |Safe to use   |   +6      |It doesn't contain any harmful substances.           |                                       
+|               |Easy to use   |   +4      |As it is fully automatic, just a tap starts the      | 
 |               |              |           |machine.So it is easy to use.                        |                             
-|               |Portability   |           |It isn't that heavy. It is portable.                 |                    
-|               |Automatic     |           |It isn't fully automatic. As the spraying work is    |
+|               |Portability   |   -7      |It isn't that heavy. It is portable.                 |                    
+|               |Automatic     |   +9      |It isn't fully automatic. As the spraying work is    |
 |               |              |           |manual                                               |         
-|   05          |Safe to use   |           |As the gears are used it may harm the user. So it is |
+|   05          |Safe to use   |   -6      |As the gears are used it may harm the user. So it is |
 |               |              |           | not safe to use                                     |
-|               |Easy to use   |           |It has many mechanisms involved and so it is not that
+|               |Easy to use   |   -8      |It has many mechanisms involved and so it is not that
 |               |              |           |  easy to use.                                       |
-|               |Portability   |           |It isn't a heavy machine and it can be carried.      |
-|               |Automatic     |           |It has got spur gears and other mechanisms which make 
+|               |Portability   |   +14     |It isn't a heavy machine and it can be carried.      |
+|               |Automatic     |   +9      |It has got spur gears and other mechanisms which make| 
 |               |              |           |it a  fully automatic machine                        |
                                                                          
