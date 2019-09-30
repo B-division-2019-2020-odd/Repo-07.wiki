@@ -35,10 +35,6 @@
 |               |Easy to use   |   -4      |As it is automatic its operation is easy.            |
 |               |Portability   |   -14     |It is not portable as the machine is bit heavier.    |
 |               |Automatic     |   +9      |It is battery operated                               |
-|   03          |Safe to use   |           |                                                     |
-|               |Easy to use   |           |                                                     |
-|               |Portability   |           |                                                     |
-|               |Automatic     |           |                                                     |
 |   04          |Safe to use   |   +6      |It doesn't contain any harmful substances.           |                                       
 |               |Easy to use   |   +4      |As it is fully automatic, just a tap starts the      | 
 |               |              |           |machine.So it is easy to use.                        |                             
