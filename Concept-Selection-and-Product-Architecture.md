@@ -51,4 +51,29 @@
 |               |Portability   |   +14     |It isn't a heavy machine and it can be carried.      |
 |               |Automatic     |   +9      |It has got spur gears and other mechanisms which make
 |               |              |           |it a  fully automatic machine                        |
-                                                                         
+
+
+## clustering of sub-functions and functions into sub-systems in function tree
+## Identified list of sub-systems  
+| Sl. No.      |    Subsytem   |
+|--------------|---------------|
+|     1        |Cleaning task  |
+|     2        |Indicators     |
+|     3        |Working        |
+
+## System interaction details table 
+## Interaction details
+   Materials interaction: Liquid sprays from the bottom of the board to the board.
+   Energy interaction   : Electrical energy is converted into mechanical energy which in turn produces horizontal motion
+   Spatial interaction  : Geometrical dimensions, tolerance, degrees of freedom and constraints.           
+   Data interaction     : Signals the indication of completion of task.
+
+## Chart        
+## Cleaning task      
+| Interactions        |   Indicators    | Working      |
+|----                 |-----------------|--------------|
+|Material interactions|     YES         |     NO       |  
+|Energy interactions  |     YES         |     NO       |  
+|Spatial interactions |     YES         |     NO       |   
+|Data interactions    |     NO          |     YES      |   
+By                                    
