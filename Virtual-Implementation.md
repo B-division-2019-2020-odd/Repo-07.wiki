@@ -16,3 +16,6 @@
 
 ## Motor Sizing
 ![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-12-09%20at%2012.06.04%20PM.jpeg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-12-09%20at%2012.06.04%20PM.jpeg?raw=true)
+
+## Bill of Materials
+![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-12-09%20at%2012.36.30%20PM.jpeg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-12-09%20at%2012.36.30%20PM.jpeg?raw=true)
