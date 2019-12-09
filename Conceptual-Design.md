@@ -24,6 +24,7 @@ Design an automatic white board machine which is easy to use and has safety meas
 |-----|-------------|
 |01.|Spraying of liquid|
 |02.|Cleaning of the board|
+|03.|It indicates after completion of work|
 |03.|Space for keeping the markers|
 |04.|Works on wireless|
 
