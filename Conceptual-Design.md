@@ -24,9 +24,8 @@ Design an automatic white board machine which is easy to use and has safety meas
 |-----|-------------|
 |01.|Spraying of liquid|
 |02.|Cleaning of the board|
-|03.|Indication of completed task|
-|04.|Space for keeping the markers|
-|05.|Works on wireless|
+|03.|Space for keeping the markers|
+|04.|Works on wireless|
 
 ### Function Tree
 ![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-30%20at%207.43.21%20PM%20(2).jpeg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-09-30%20at%207.43.21%20PM%20(2).jpeg?raw=true)
