@@ -30,7 +30,7 @@ Team Members:-
 | Is it safe to use?                    |   Yes                            |    Y    |        |           |
 | Material of the machine               |   Magnetic                       |         |        |    Y      |
 | Does it indicate the completion of
-  the task?                             |   Yes                            |         |    Y   |           |
+  the task?                             |   No                             |         |    Y   |           |
 | What is the size of the board?        |   2*3 Feet                       |         |        |    Y      |
 | Does it clean white board only?       |   Yes                            |         |        |    Y      |
 | Spraying of the liquid                |   Available                      |         |    Y   |           |
@@ -84,13 +84,13 @@ Design an automatic white board cleaner which is easy to use and has safety meas
 
 1.4 Establish functions 
 
-|Sl.NO|         FUNCTIONS                    |
-|-----|--------------------------------------|
-|01.  | It cleans the board completely       |
-|02.  | It indicates after completion of work|
-|03.  | It sprays the liquid                 |
-|04.  | It provides space to keep markers    |
-|05.  | It works on wireless control         |
+|Sl.NO|         FUNCTIONS                             |
+|-----|---------------------------------------------- |
+|01.  | It cleans the board completely                |
+|02.  | It does not indicates after completion of work|
+|03.  | It sprays the liquid                          |
+|04.  | It provides space to keep markers             |
+|05.  | It works on wireless control                  |
 ## ## Problem definition version 1.3
 Design an automatic white board machine which is easy to use and has safety measures.It is portable.The size of the board is 2*3 ft,the cleaner cleans white board only and the cost of the white board cleaner shouldn't exceed Rs. 4000/-. It sprays the liquid, cleans the white board completely and so does indicate the completion of the work. It provides space to keep markers.It works on wireless control.
  
