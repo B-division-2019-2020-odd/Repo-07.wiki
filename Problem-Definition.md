@@ -87,7 +87,7 @@ Design an automatic white board cleaner which is easy to use and has safety meas
 |Sl.NO|         FUNCTIONS                             |
 |-----|---------------------------------------------- |
 |01.  | It cleans the board completely                |
-|02.  | It does not indicates after completion of work|
+|02.  | It does not indicate after completion of work |
 |03.  | It sprays the liquid                          |
 |04.  | It provides space to keep markers             |
 |05.  | It works on wireless control                  |
