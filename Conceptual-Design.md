@@ -3,7 +3,7 @@
 ## Task 2.1:
 
 ### Problem Definition
-Design an automatic white board machine which is easy to use and has safety measures.It is portable.The size of the board is 2*3 ft,the cleaner cleans white board only and the cost of the white board cleaner shouldn't exceed Rs. 4000/-. It sprays the liquid, cleans the white board completely and so does indicate the completion of the work. It provides space to keep markers.It works on wireless control.
+Design an automatic white board machine which is easy to use and has safety measures.It is portable.The size of the board is 2*3 ft,the cleaner cleans white board only and the cost of the white board cleaner shouldn't exceed Rs. 4000/-. It sprays the liquid, cleans the white board completely. It provides space to keep markers.It works on wireless control.
 
 ## Task 2.2:
 
