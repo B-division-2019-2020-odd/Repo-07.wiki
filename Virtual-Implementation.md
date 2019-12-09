@@ -10,3 +10,6 @@
 
 ## Flowchart
 ![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-11-25%20at%2010.45.50%20AM.jpeg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-11-25%20at%2010.45.50%20AM.jpeg?raw=true)
+
+## Circuit Diagram
+![https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(41).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-07/blob/master/Screenshot%20(41).png?raw=true)
